@@ -1,0 +1,14 @@
+node_modules
+dist
+.DS_Store
+*.local
+.env
+
+.vercel
+.env*
+
+# private or not part of the site
+/*.pdf
+/*.png
+/*.jpg
+/PROJECTS.md
